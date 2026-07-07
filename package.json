@@ -1,0 +1,21 @@
+{
+  "name": "@forexcodes/pine-validator",
+  "version": "0.1.0",
+  "description": "Deterministic static analysis for TradingView Pine Script v6 — catches look-ahead bias, repainting, version-hygiene and intent-mismatch bugs a backtest hides. No network, no dependencies.",
+  "keywords": ["pine-script", "pinescript", "tradingview", "repaint", "look-ahead-bias", "static-analysis", "linter", "trading"],
+  "license": "MIT",
+  "author": "Veltrix Technology LLC (ForexCodes)",
+  "homepage": "https://forexcodes.com",
+  "repository": { "type": "git", "url": "https://github.com/ForexCodes/pine-validator" },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc -p ./",
+    "demo": "node --experimental-strip-types demo.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
